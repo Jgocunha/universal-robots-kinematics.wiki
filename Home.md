@@ -8,4 +8,4 @@ Here you will find tutorials on how to:
 * verify UR robot´s singularities;
 * and more...
 
-If you have any doubts reach us directly trough our e-mails: [João Cunha](gasparcunha19@outlook.pt), [João Pereira](joaopereira19973@gmail.com). 
+If you have any doubts reach us directly through our e-mails: [João Cunha](gasparcunha19@outlook.pt), [João Pereira](joaopereira19973@gmail.com). 
