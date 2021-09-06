@@ -4,7 +4,6 @@
 
 The scene is composed of an UR10 robot model available in *CoppeliaSim* model browser, with a Unigripper Co/Light Regular model attached to its flange. Additionally, the robot is setup on top of a cylindrical pedestal with 0.3 m diameter and 0.7 m height.
 
-![Scene setup](https://github.com/Jgocunha/universal-robots-kinematics/blob/main/Images/SceneSetup.png)
 
 ## Embedded Scripts
 
