@@ -4,6 +4,4 @@ To execute the simulation launch the *KinematicsTest.ttt* scene and run it. Afte
 
 Comparing the end-effector position calculated in MATLAB we can see it is equal to the value presented in *CoppeliaSim*. Moreover, in the MATLAB command window it is possible to verify that there is one inverse kinematic solution that is equal to the pre-defined target joint values, and that all the other solutions produce the same end-effector position in *CoppeliaSim*. 
 
-Follow the following link for a [video](https://youtu.be/Z4mpqeP2lV8) of simulation execution.
-
-![Visual representation of the simulation environment](https://github.com/Jgocunha/universal-robots-kinematics/blob/main/Images/proof.png)
+Follow the following link for a [video](https://www.youtube.com/watch?v=8CGWcW34lxo) of simulation execution.
