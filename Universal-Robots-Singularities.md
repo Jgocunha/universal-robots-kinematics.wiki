@@ -7,7 +7,7 @@ Considering the robot’s work-space, besides having a reach of 1300 mm it is im
 - **Shoulder singularities**: Happen when the intersection point of the axes of joints 5 and 6 aligns with the plane passing through the axes of joints 1 and 2, causing joints 1 and 4 to spin 180 degrees instantaneously.
 
 Video link:
-[Visual representation in Polyscope.](https://www.youtube.com/watch?v=Ob54CC6PCjM&feature=youtu.be)
+[Visual representation in Polyscope.](https://www.youtube.com/watch?v=e6J4EBZgDm4)
 
 ![Singularities](https://github.com/Jgocunha/universal-robots-kinematics/blob/bug-fix/Images/singu.png)
 
